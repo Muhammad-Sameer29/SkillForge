@@ -58,5 +58,3 @@ It allows users to register, login, browse courses, enroll in courses, and view 
 - JWT (JSON Web Token)
 
 ---
-
-##  Project Structure
